@@ -1,0 +1,25 @@
+record_code,record_name,owner,source_document,retention_baseline,protection_and_disposal
+FR-INC-001,Incoming Inspection Form,QC Supervisor,INC-SOP-001,Shelf life + 1 year minimum 3 years,Restricted QMS storage; approved destruction
+FR-CCP-001,CCP Monitoring Form,FSTL,HACCP-SOP-001,Shelf life + 1 year minimum 3 years,Locked electronic audit trail or controlled archive
+FR-OPRP-001,OPRP Monitoring Form,FSTL,HACCP-SOP-001,Shelf life + 1 year minimum 3 years,Locked electronic audit trail or controlled archive
+FR-MD-001,Metal Detector Check Sheet,QC Manager,MD-WI-001,Shelf life + 1 year minimum 3 years,Lot indexed and restricted
+FR-CAL-002,Calibration Record,Calibration Coordinator,CAL-SOP-001,Equipment life minimum 3 years,Equipment indexed; approved destruction
+FR-TMP-001,Temperature Record,Area Supervisor,WH-SOP-001,Shelf life + 1 year minimum 3 years,Logger backup and exception review
+FR-HUM-001,Humidity Record,Warehouse Manager,WH-SOP-001,Shelf life + 1 year minimum 3 years,Logger backup and exception review
+FR-SAN-001,Cleaning Checklist,Sanitation Manager,SAN-SOP-001,Minimum 3 years,Area/equipment indexed
+FR-PST-002,Pest Monitoring,QA Manager,PST-SOP-001,Minimum 3 years,Restricted due pesticide/security data
+FR-SUP-001,Supplier Evaluation Form,Supplier Quality Manager,SUP-SOP-001,Approval period + 3 years,Supplier indexed; restricted commercial data
+FR-REL-001,Product Release Form,QC Manager,QC-SOP-001,Shelf life + 1 year minimum 3 years,Lot indexed and release authority controlled
+FR-NCR-001,Non Conformance Report,QA Manager,NCR-SOP-001,Closure + 3 years minimum,Restricted QMS storage
+FR-CAPA-001,CAPA Form,CAPA Coordinator,CAPA-SOP-001,Closure + 3 years minimum,Restricted QMS storage
+FR-AUD-002,Internal Audit Checklist,Lead Auditor,AUD-SOP-001,Audit cycle + 3 years,Auditor/QA access; approved destruction
+FR-TRN-002,Training Record,Training Coordinator,TRN-SOP-001,Employment/authorization + 3 years,Personal data restricted
+FR-GBP-002,Glass Inspection Checklist,Foreign Material Coordinator,GBP-SOP-001,Minimum 3 years,Area indexed
+FR-TRC-001,Traceability Form,Traceability Coordinator,TRC-SOP-001,Shelf life + 1 year minimum 3 years,Lot/customer access restricted
+FR-MRC-002,Recall Simulation Report,Recall Coordinator,MRC-SOP-001,Minimum 3 years,Management/recall team restricted
+FR-MRM-002,Management Review Minutes,QA Manager,MRM-SOP-001,Minimum 3 years,Top management restricted
+FR-KPI-001,KPI Dashboard,Management System,OBJ-SOP-001,Minimum 3 years,Read controlled; source data protected
+FR-RSK-001,Risk Register,Risk Coordinator,RSK-SOP-001,Current + 3 years,Owner/management access
+FR-CHG-001,Change Request,Change Coordinator,CHG-SOP-001,Asset/product life + 3 years,Change ID indexed
+FR-COM-001,Customer Complaint Form,Customer Quality Manager,COM-SOP-001,Shelf life + 1 year minimum 3 years,Personal/customer data restricted
+FR-EMP-002,Environmental Monitoring Record,Microbiology Manager,ENV-SOP-001,Minimum 3 years,Site/sample point indexed

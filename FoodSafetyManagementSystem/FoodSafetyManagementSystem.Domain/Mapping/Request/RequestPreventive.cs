@@ -1,0 +1,18 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace FoodSafetyManagementSystem.Domain.Mapping.Request
+{
+    public class RequestPreventive
+    {
+        public string Line { get; set; } = string.Empty;
+        public string Machine { get; set; } = string.Empty;
+        public string Technician { get; set; } = string.Empty;
+        public string Action { get; set; } = string.Empty;
+        public byte[]? Image { get; set; }
+        public DateTime TimeStamp { get; set; }
+    }
+}

@@ -1,0 +1,82 @@
+document_number,title,level,owner,status,revision,review_cycle
+IMS-MAN-001,Integrated Management Manual,1,QA Manager,EFFECTIVE,00,Annual/triggered
+COR-MAN-001,Company Profile,1,Corporate Secretary,EFFECTIVE,00,Annual/triggered
+QMS-MAN-001,Quality Manual,1,QA Manager,EFFECTIVE,00,Annual/triggered
+FSMS-MAN-001,Food Safety Manual,1,Food Safety Team Leader,EFFECTIVE,00,Annual/triggered
+COR-POL-001,Vision Mission and Integrated Policy,1,President Director,EFFECTIVE,00,Annual/triggered
+COR-ORG-001,Organization Chart and Role Profile,1,HR Manager,EFFECTIVE,00,Annual/triggered
+IMS-MAP-001,Process Interaction and PDCA Map,1,QA Manager,EFFECTIVE,00,Annual/triggered
+DCC-SOP-001,Document Control,2,Document Controller,EFFECTIVE,00,Annual/triggered
+REC-SOP-001,Record Control,2,Document Controller,EFFECTIVE,00,Annual/triggered
+AUD-SOP-001,Internal Audit,2,Lead Internal Auditor,EFFECTIVE,00,Annual/triggered
+MRM-SOP-001,Management Review,2,QA Manager,EFFECTIVE,00,Annual/triggered
+CA-SOP-001,Corrective Action,2,QA Manager,EFFECTIVE,00,Annual/triggered
+PA-SOP-001,Preventive Action,2,Risk Coordinator,EFFECTIVE,00,Annual/triggered
+CAPA-SOP-001,CAPA Management,2,CAPA Coordinator,EFFECTIVE,00,Annual/triggered
+RSK-SOP-001,Risk and Opportunity Management,2,Risk Coordinator,EFFECTIVE,00,Annual/triggered
+CHG-SOP-001,Change Management,2,Change Control Board,EFFECTIVE,00,Annual/triggered
+COM-SOP-001,Complaint Handling,2,Customer Quality Manager,EFFECTIVE,00,Annual/triggered
+SUP-SOP-001,Supplier Evaluation and Approval,2,Supplier Quality Manager,EFFECTIVE,00,Annual/triggered
+PUR-SOP-001,Purchasing Control,2,Procurement Manager,EFFECTIVE,00,Annual/triggered
+INC-SOP-001,Incoming Inspection,2,QC Supervisor,EFFECTIVE,00,Annual/triggered
+PRO-SOP-001,Production Control,2,Production Manager,EFFECTIVE,00,Annual/triggered
+QC-SOP-001,Quality Control and Product Release,2,QC Manager,EFFECTIVE,00,Annual/triggered
+PKG-SOP-001,Packaging and Label Control,2,Packaging Manager,EFFECTIVE,00,Annual/triggered
+WH-SOP-001,Storage and Warehouse Control,2,Warehouse Manager,EFFECTIVE,00,Annual/triggered
+DST-SOP-001,Distribution and Transport Control,2,Logistics Manager,EFFECTIVE,00,Annual/triggered
+MNT-SOP-001,Preventive and Corrective Maintenance,2,Engineering Manager,EFFECTIVE,00,Annual/triggered
+CAL-SOP-001,Calibration and Verification,2,Calibration Coordinator,EFFECTIVE,00,Annual/triggered
+SAN-SOP-001,Cleaning and Sanitation SSOP,2,Sanitation Manager,EFFECTIVE,00,Annual/triggered
+PST-SOP-001,Pest Control,2,Pest Control Coordinator,EFFECTIVE,00,Annual/triggered
+HYG-SOP-001,Personal Hygiene and Personnel Practices,2,Hygiene Coordinator,EFFECTIVE,00,Annual/triggered
+GBP-SOP-001,Glass and Brittle Plastic Control,2,Foreign Material Coordinator,EFFECTIVE,00,Annual/triggered
+FMC-SOP-001,Foreign Material Control,2,Foreign Material Coordinator,EFFECTIVE,00,Annual/triggered
+TRC-SOP-001,Traceability and Mass Balance,2,Traceability Coordinator,EFFECTIVE,00,Annual/triggered
+RCL-SOP-001,Product Recall and Withdrawal,2,Recall Coordinator,EFFECTIVE,00,Annual/triggered
+MRC-SOP-001,Mock Recall,2,Recall Coordinator,EFFECTIVE,00,Annual/triggered
+FD-SOP-001,Food Defense,2,Food Defense Team Leader,EFFECTIVE,00,Annual/triggered
+FF-SOP-001,Food Fraud Prevention,2,Food Fraud Team Leader,EFFECTIVE,00,Annual/triggered
+ALG-SOP-001,Allergen Management,2,Allergen Coordinator,EFFECTIVE,00,Annual/triggered
+WST-SOP-001,Waste and Food Loss Management,2,EHS Manager,EFFECTIVE,00,Annual/triggered
+LAB-SOP-001,Laboratory and Sampling Control,2,Laboratory Manager,EFFECTIVE,00,Annual/triggered
+TRN-SOP-001,Training Competency and Awareness,2,Training Coordinator,EFFECTIVE,00,Annual/triggered
+EMR-SOP-001,Emergency Preparedness and Response,2,Emergency Coordinator,EFFECTIVE,00,Annual/triggered
+HACCP-SOP-001,HACCP Study and Hazard Control Plan,2,Food Safety Team Leader,EFFECTIVE,00,Annual/triggered
+NCR-SOP-001,Nonconformity and Nonconforming Output,2,QA Manager,EFFECTIVE,00,Annual/triggered
+OBJ-SOP-001,Objectives and KPI Management,2,QA Manager,EFFECTIVE,00,Annual/triggered
+ENV-SOP-001,Environmental Monitoring Program,2,Microbiology Manager,EFFECTIVE,00,Annual/triggered
+MIX-WI-001,WI Mesin Mixing,3,Mixing Operator,EFFECTIVE,00,Annual/triggered
+CKG-WI-001,WI Cooking,3,Cooking Operator,EFFECTIVE,00,Annual/triggered
+FIL-WI-001,WI Filling,3,Filling Operator,EFFECTIVE,00,Annual/triggered
+PAC-WI-001,WI Packing,3,Packing Operator,EFFECTIVE,00,Annual/triggered
+MD-WI-001,WI Metal Detector,3,QC Inspector,EFFECTIVE,00,Annual/triggered
+XR-WI-001,WI X-Ray Inspection,3,QC Inspector,EFFECTIVE,00,Annual/triggered
+LBL-WI-001,WI Label Checking,3,Line QC,EFFECTIVE,00,Annual/triggered
+SAM-WI-001,WI Sampling,3,Sampler,EFFECTIVE,00,Annual/triggered
+SAN-WI-001,WI Sanitation,3,Sanitation Leader,EFFECTIVE,00,Annual/triggered
+CIP-WI-001,WI CIP,3,CIP Operator,EFFECTIVE,00,Annual/triggered
+LCL-WI-001,WI Line Clearance,3,Line Leader,EFFECTIVE,00,Annual/triggered
+FR-INC-001,Incoming Inspection Form,4,QC Inspector,EFFECTIVE,00,Annual/triggered
+FR-CCP-001,CCP Monitoring Form,4,CCP Operator,EFFECTIVE,00,Annual/triggered
+FR-OPRP-001,OPRP Monitoring Form,4,OPRP Operator,EFFECTIVE,00,Annual/triggered
+FR-MD-001,Metal Detector Check Sheet,4,QC Inspector,EFFECTIVE,00,Annual/triggered
+FR-CAL-002,Calibration Record,4,Calibration Coordinator,EFFECTIVE,00,Annual/triggered
+FR-TMP-001,Temperature Record,4,Area Operator,EFFECTIVE,00,Annual/triggered
+FR-HUM-001,Humidity Record,4,Warehouse Operator,EFFECTIVE,00,Annual/triggered
+FR-SAN-001,Cleaning Checklist,4,Sanitation Operator,EFFECTIVE,00,Annual/triggered
+FR-PST-002,Pest Monitoring Form,4,Pest Control Coordinator,EFFECTIVE,00,Annual/triggered
+FR-SUP-001,Supplier Evaluation Form,4,Supplier Quality,EFFECTIVE,00,Annual/triggered
+FR-REL-001,Product Release Form,4,Authorized Releaser,EFFECTIVE,00,Annual/triggered
+FR-NCR-001,Non Conformance Report,4,NCR Coordinator,EFFECTIVE,00,Annual/triggered
+FR-CAPA-001,CAPA Form,4,CAPA Coordinator,EFFECTIVE,00,Annual/triggered
+FR-AUD-002,Internal Audit Checklist,4,Lead Auditor,EFFECTIVE,00,Annual/triggered
+FR-TRN-002,Training Record,4,Training Coordinator,EFFECTIVE,00,Annual/triggered
+FR-GBP-002,Glass Inspection Checklist,4,Foreign Material Coordinator,EFFECTIVE,00,Annual/triggered
+FR-TRC-001,Traceability Form,4,Traceability Coordinator,EFFECTIVE,00,Annual/triggered
+FR-MRC-002,Recall Simulation Report,4,Recall Coordinator,EFFECTIVE,00,Annual/triggered
+FR-MRM-002,Management Review Minutes,4,QA Manager,EFFECTIVE,00,Annual/triggered
+FR-KPI-001,KPI Dashboard,4,Data Analyst,EFFECTIVE,00,Annual/triggered
+FR-RSK-001,Risk Register,4,Risk Coordinator,EFFECTIVE,00,Annual/triggered
+FR-CHG-001,Change Request Form,4,Change Coordinator,EFFECTIVE,00,Annual/triggered
+FR-COM-001,Customer Complaint Form,4,Customer Quality,EFFECTIVE,00,Annual/triggered
+FR-EMP-002,Environmental Monitoring Record,4,Microbiology Analyst,EFFECTIVE,00,Annual/triggered
